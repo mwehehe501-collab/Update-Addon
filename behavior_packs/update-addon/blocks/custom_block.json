@@ -1,0 +1,22 @@
+{
+  "format_version": "1.19.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "update_addon:custom_block",
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "custom_block_texture",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [0, 0, 0],
+        "size": [16, 16, 16]
+      },
+      "minecraft:map_color": "#8B4513"
+    }
+  }
+}

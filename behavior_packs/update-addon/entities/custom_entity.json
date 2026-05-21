@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "update_addon:custom_entity",
+      "is_summonable": true,
+      "is_spawnable": true,
+      "is_experimental": false
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:physics": {},
+      "minecraft:collider": {
+        "width": 0.6,
+        "height": 1.8
+      },
+      "minecraft:health": {
+        "value": 20
+      }
+    },
+    "events": {}
+  }
+}

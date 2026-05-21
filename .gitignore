@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Minecraft specific
+*.mcaddon
+*.mcpack
+.minecraft/
+
+# Build artifacts
+build/
+dist/
